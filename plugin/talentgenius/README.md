@@ -1,6 +1,6 @@
 # TalentGenius
 
-TalentGenius turns a goal into a playbook: a plan of tasks, each with steps for you, for AI, or for a sign-off. This plugin lets you work a playbook you already have inside your AI assistant. It walks you through one task at a time, shows the prompt for each AI step, runs it when you say yes, and saves your progress so you can pick up later.
+TalentGenius turns a goal into a playbook: a plan of tasks, each with steps for you, for AI, or for a sign-off. This plugin lets you work a playbook you already have inside your AI assistant. It walks you through one task at a time, shows the prompt for each AI step, runs it when you say yes (or straight away, if you ask it to), and saves your progress so you can pick up later.
 
 ## Install
 
@@ -30,7 +30,7 @@ Only what you ask about your playbooks. Your requests, such as listing your play
 
 ## Access
 
-Accounts are invite-only at launch. If your email is not on the list you will see a waitlist page, and the sign-in will be declined. New playbooks are created on the web at <https://app.talentgenius.io/new>.
+If the sign-in is declined, the TalentGenius page in your browser says why. New playbooks are created on the web at <https://app.talentgenius.io/new>.
 
 ## Privacy and support
 

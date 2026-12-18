@@ -8,7 +8,7 @@
 			"name": "talentgenius",
 			"source": {
 				"source": "local",
-				"path": "./plugin/talentgenius"
+				"path": "./plugin/talentgenius-openai"
 			},
 			"policy": {
 				"installation": "AVAILABLE",

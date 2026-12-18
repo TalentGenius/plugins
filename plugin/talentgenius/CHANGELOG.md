@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0 - 2026-12-18
+
+- The plugin package for Claude no longer includes the dark icon, which Claude does not use.
+
 ## 1.6.7 - 2026-11-05
 
 - The plugin's manifest links to its source repository and to its README as documentation.
