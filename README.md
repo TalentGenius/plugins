@@ -4,7 +4,7 @@ This repository is the plugin marketplace of TalentGenius, Inc. ([talentgenius.i
 
 The plugin lets you work your approved TalentGenius playbooks one task at a time from ChatGPT or Claude. The plugin is `talentgenius`.
 
-Accounts are invite-only. If a sign-in ends with access denied, your email has not been invited yet.
+If a sign-in ends with access denied, the TalentGenius page in your browser says why.
 
 **Easiest:** sign in to <https://app.talentgenius.io/plugin>, pick your app and follow the page. The sections below say the same thing.
 
@@ -20,7 +20,7 @@ Set up TalentGenius for me, so I can work my TalentGenius playbooks here. Talent
 
 2. Sign me in. The terminal pane does not have CLAUDE_CODE_EXECPATH, so first get your own full path by running echo "$CLAUDE_CODE_EXECPATH" in your shell (if it is empty, use claude). Then, in the terminal pane, run that path in quotes, followed by: mcp login plugin:talentgenius:talentgenius
    In PowerShell, put & before the quoted path.
-   It opens my browser; if it does not, show me the link it prints. Tell me to sign in to TalentGenius and press Allow, then wait until it prints "Authenticated". If it ends with access denied, tell me my email has to be invited to TalentGenius first and stop. If the login command fails any other way, tell me to type /mcp in this chat, pick TalentGenius, sign in and press Allow.
+   It opens my browser; if it does not, show me the link it prints. Tell me to sign in to TalentGenius and press Allow, then wait until it prints "Authenticated". If it ends with access denied, tell me the sign-in was declined and stop. If the login command fails any other way, tell me to type /mcp in this chat, pick TalentGenius, sign in and press Allow.
 
 3. Start a new session for me whose first message is "Show me my TalentGenius playbooks", and tell me to open it. If you cannot start one, tell me to open a new session and type that.
 ```
